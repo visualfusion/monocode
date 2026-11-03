@@ -388,6 +388,18 @@ pub(crate) const INDEX: &[(&str, Section, &str, &str)] = &[
         "streaming pacing immediate latency performance animation",
     ),
     (
+        "collapse-tool-groups",
+        Section::Chat,
+        "Collapse tool groups",
+        "tool calls commands steps expand closed mobile compact activity",
+    ),
+    (
+        "fold-finished-work",
+        Section::Chat,
+        "Fold finished work",
+        "worked for collapse tool calls reply inline expanded history turns",
+    ),
+    (
         "follow-up",
         Section::Chat,
         "Follow-up behavior",
@@ -434,6 +446,12 @@ pub(crate) const INDEX: &[(&str, Section, &str, &str)] = &[
         Section::Providers,
         "Agent CLIs",
         "codex opencode cursor grok pi omp fx hermes antigravity devin binary path",
+    ),
+    (
+        "background-model",
+        Section::Providers,
+        "Background model",
+        "title generation commit message branch worktree name pull request haiku fast small",
     ),
     (
         "provider-accounts",
